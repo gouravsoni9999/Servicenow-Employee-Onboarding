@@ -48,7 +48,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-28 09:13:06</sys_created_on>
-        <sys_id>a993e64ef43053107f44b2cc89952c91</sys_id>
         <sys_name>Department</sys_name>
         <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
         <sys_policy/>

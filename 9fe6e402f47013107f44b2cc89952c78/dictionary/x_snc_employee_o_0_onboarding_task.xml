@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f6825e4af4bc13107f44b2cc89952c39" extends="task" label="Onboarding Task" max_length="40" name="x_snc_employee_o_0_onboarding_task" type="collection">
+        <element label="Onboarding Case" max_length="32" name="onboarding_case" reference="x_snc_employee_o_0_onboarding_case" type="reference"/>
+        <element label="Depends On" max_length="32" name="depends_on" reference="x_snc_employee_o_0_onboarding_task" type="reference"/>
+        <element choice="1" default="standard" label="Criticality" max_length="40" name="criticality" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Standard" sequence="1" value="standard"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="critical"/>
+            </choice>
+        </element>
+        <element choice="1" default="pending" label="Task Status" max_length="40" name="task_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="Overdue" sequence="4" value="overdue"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="Blocked" sequence="2" value="blocked"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+            </choice>
+        </element>
+        <element choice="1" default="hr" label="Workstream" max_length="40" name="workstream" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Finance" sequence="4" value="finance"/>
+                <element inactive_on_update="false" label="Security" sequence="3" value="security"/>
+                <element inactive_on_update="false" label="Facilities" sequence="2" value="facilities"/>
+                <element inactive_on_update="false" label="IT" sequence="1" value="it"/>
+                <element inactive_on_update="false" label="HR" sequence="0" value="hr"/>
+            </choice>
+        </element>
+        <element default="1" label="Avg Completion Days" max_length="38" name="avg_completion_days" type="decimal"/>
+    </element>
+</database>

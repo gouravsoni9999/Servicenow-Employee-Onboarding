@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="93d25a8af4bc13107f44b2cc89952c84" label="Onboarding Task Rule" max_length="40" name="x_snc_employee_o_0_onboarding_task_rule" type="collection">
+        <element display="true" label="Task Title" max_length="160" name="task_title" type="string"/>
+        <element default="true" label="Active" max_length="255" name="active" type="boolean"/>
+        <element choice="1" default="standard" label="Criticality" max_length="40" name="criticality" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Standard" sequence="1" value="standard"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="critical"/>
+            </choice>
+        </element>
+        <element label="Assignment Group" max_length="32" name="assignment_group" reference="sys_user_group" type="reference"/>
+        <element default="2" label="Days Before Joining" max_length="255" name="days_before_joining" type="integer"/>
+        <element default="ALL" label="Department Filter" max_length="100" name="department_filter" type="string"/>
+        <element choice="1" default="hr" label="Workstream" max_length="40" name="workstream" type="string">
+            <choice>
+                <element inactive_on_update="false" label="HR" sequence="0" value="hr"/>
+                <element inactive_on_update="false" label="Finance" sequence="4" value="finance"/>
+                <element inactive_on_update="false" label="Security" sequence="3" value="security"/>
+                <element inactive_on_update="false" label="Facilities" sequence="2" value="facilities"/>
+                <element inactive_on_update="false" label="IT" sequence="1" value="it"/>
+            </choice>
+        </element>
+        <element choice="1" default="ALL" label="Location Filter" max_length="40" name="location_filter" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hybrid" sequence="2" value="hybrid"/>
+                <element inactive_on_update="false" label="ALL" sequence="0" value="ALL"/>
+                <element inactive_on_update="false" label="Remote" sequence="3" value="remote"/>
+                <element inactive_on_update="false" label="Office" sequence="1" value="office"/>
+            </choice>
+        </element>
+        <element default="ALL" label="Role Filter" max_length="100" name="role_filter" type="string"/>
+        <element default="1.5" label="Avg Completion Days" max_length="38" name="avg_completion_days" type="decimal"/>
+        <index name="index">
+            <element name="assignment_group"/>
+        </index>
+    </element>
+</database>

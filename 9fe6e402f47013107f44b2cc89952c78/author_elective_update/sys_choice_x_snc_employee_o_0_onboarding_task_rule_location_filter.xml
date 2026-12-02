@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-28 13:37:28</sys_created_on>
-            <sys_id>4610ef46f4bc53107f44b2cc89952cfe</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>location_filter</sys_name>
             <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-11-28 13:37:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>4e10ef46f4bc53107f44b2cc89952cfd</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-28 13:37:28</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-11-28 13:37:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>ce10ef46f4bc53107f44b2cc89952cff</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-28 13:37:28</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-11-28 13:37:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>46102386f4bc53107f44b2cc89952c01</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-28 13:37:28</sys_updated_on>
@@ -90,7 +86,6 @@
             <sys_created_on>2026-11-28 13:37:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>ca102386f4bc53107f44b2cc89952c02</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-11-28 13:37:28</sys_updated_on>

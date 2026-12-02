@@ -6,7 +6,6 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-11-28 09:24:28</sys_created_on>
-            <sys_id>4436e682f47053107f44b2cc89952ce3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>onboarding_status</sys_name>
             <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
@@ -30,7 +29,6 @@
             <sys_created_on>2026-11-28 09:24:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>8c36e682f47053107f44b2cc89952ce4</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-02 01:02:03</sys_updated_on>
@@ -50,7 +48,6 @@
             <sys_created_on>2026-11-28 09:24:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>8836e682f47053107f44b2cc89952cf2</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-02 01:02:04</sys_updated_on>
@@ -70,7 +67,6 @@
             <sys_created_on>2026-11-28 09:24:28</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>0436e682f47053107f44b2cc89952cf5</sys_id>
             <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2026-12-02 01:02:04</sys_updated_on>

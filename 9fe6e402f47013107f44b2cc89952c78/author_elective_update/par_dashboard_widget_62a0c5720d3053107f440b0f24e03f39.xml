@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">552190360db813107f440b0f24e03fed</canvas>
+        <component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component>
+        <component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Onboarding Case","sourceType":"table","tableOrViewName":"x_snc_employee_o_0_onboarding_case","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"headerTitle":"Employee Readiness Score","headingLevel":2,"showBorder":true,"bareBorder":false,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","id":"ZEdGaWJHVjRYM051WTE5bGJYQnNiM2xsWlY5dlh6QmZiMjVpYjJGeVpHbHVaMTlqWVhObE1UYzVOakF6TWpNM09UWXdPUT09MTc5NjAzMjM4MjMzMA==","aggregateFunction":"AVG","numberFormat":{"customFormat":false},"axisId":"primary","aggregateField":"readiness_score"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","groupByField":"employee","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"sortBy":"value","sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"hq5kuk66","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user"}</component_props>
+        <h>13</h>
+        <name/>
+        <required_translations>[{"comment":"","message":"Onboarding Case","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"Employee Readiness Score","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"}]</required_translations>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 09:56:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>62a0c5720d3053107f440b0f24e03f39</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>par_dashboard_widget_62a0c5720d3053107f440b0f24e03f39</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 12:19:27</sys_updated_on>
+        <visualization/>
+        <w>15</w>
+        <widget_props/>
+        <x>1</x>
+        <y>17</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</application>
+        <file_path/>
+        <instance_id>63433ce9c3b81f50ec0f5385e001319a</instance_id>
+        <instance_name>sya-nov-9578-0012</instance_name>
+        <name>par_dashboard_widget_62a0c5720d3053107f440b0f24e03f39</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">552190360db813107f440b0f24e03fed</canvas><component display_value="Horizontal bar">85855283b7e03010097cb81cde11a91d</component><component_props>{"configVersion":"23.0.0-ci-SNAPSHOT","chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"colorConfig":{"type":"default"},"newReporting":false,"enableAddZerosAtApi":true,"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Onboarding Case","sourceType":"table","tableOrViewName":"x_snc_employee_o_0_onboarding_case","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","dataCategories":["trend","group","simple"]}],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"headerTitle":"Employee Readiness Score","headingLevel":2,"showBorder":true,"bareBorder":false,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"metrics":[{"dataSource":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","id":"ZEdGaWJHVjRYM051WTE5bGJYQnNiM2xsWlY5dlh6QmZiMjVpYjJGeVpHbHVaMTlqWVhObE1UYzVOakF6TWpNM09UWXdPUT09MTc5NjAzMjM4MjMzMA==","aggregateFunction":"AVG","numberFormat":{"customFormat":false},"axisId":"primary","aggregateField":"readiness_score"}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4X3NuY19lbXBsb3llZV9vXzBfb25ib2FyZGluZ19jYXNlMTc5NjAzMjM3OTYwOQ==","groupByField":"employee","isRange":false,"isChoice":false,"isPaBucket":false}],"maxNumberOfGroups":"ALL","numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"sortBy":"value","sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"componentId":"hq5kuk66","emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"filterConfigurations":"@state.parFilters","showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"showChangeFrom":"previous","useCurrentDateForEnd":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user"}</component_props><h>13</h><name/><required_translations>[{"comment":"","message":"Onboarding Case","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"Employee Readiness Score","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"No data available.","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"},{"comment":"","message":"There are no scores available for the selected criteria. Contact your admin for more info.","code":"PAR_DASHBOARD.552190360db813107f440b0f24e03fed.62a0c5720d3053107f440b0f24e03f39"}]</required_translations><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 09:56:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>62a0c5720d3053107f440b0f24e03f39</sys_id><sys_mod_count>3</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package><sys_policy/><sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope><sys_update_name>par_dashboard_widget_62a0c5720d3053107f440b0f24e03f39</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-01 12:19:27</sys_updated_on><visualization/><w>15</w><widget_props/><x>1</x><y>17</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>197919722</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>63e6e402f47013107f44b2cc89952c7d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 12:19:27</sys_created_on>
+        <sys_id>680baac3643c53107f44f8990e2f3bb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2318bad980000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 12:19:27</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>ac0baac3ae3c5310383b189f91c163af</update_guid>
+        <update_guid_history>ac0baac3ae3c5310383b189f91c163af:197919722,7b514e8741f05310ec8f00df9ea831f4:-594317818,7562853a1830531024a09b6cd4c310e2:82318044,6ea0c572e83053106ee893b18965a83a:696092677</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">5e4ba207643c53107f44f8990e2f3bd3</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 12:20:40</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>2557c47c5e564fec8d71edaae9dd7764</sys_id>
+        <sys_metadata>62a0c5720d3053107f440b0f24e03f39</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_scope_delete display_value="">2962e33daa294c3782c72b8c4746b991</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_62a0c5720d3053107f440b0f24e03f39</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_62a0c5720d3053107f440b0f24e03f39">680baac3643c53107f44f8990e2f3bb0</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 12:20:40</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

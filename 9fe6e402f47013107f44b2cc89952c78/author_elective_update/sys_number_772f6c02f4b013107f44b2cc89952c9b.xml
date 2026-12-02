@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="DELETE">
+        <category display_value="" name="x_snc_employee_o_0_onboarding_case">x_snc_employee_o_0_onboarding_case</category>
+        <maximum_digits>7</maximum_digits>
+        <number>1000</number>
+        <prefix>ONB</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 00:44:32</sys_created_on>
+        <sys_id>772f6c02f4b013107f44b2cc89952c9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ONB</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_number_772f6c02f4b013107f44b2cc89952c9b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 00:44:32</sys_updated_on>
+    </sys_number>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</application>
+        <file_path/>
+        <instance_id>63433ce9c3b81f50ec0f5385e001319a</instance_id>
+        <instance_name>sya-nov-9578-0012</instance_name>
+        <name>sys_number_772f6c02f4b013107f44b2cc89952c9b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number"><sys_number action="INSERT_OR_UPDATE"><category display_value="" name="x_snc_employee_o_0_onboarding_case">x_snc_employee_o_0_onboarding_case</category><maximum_digits>7</maximum_digits><number>1000</number><prefix>ONB</prefix><sys_class_name>sys_number</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-28 00:44:32</sys_created_on><sys_id>772f6c02f4b013107f44b2cc89952c9b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>ONB</sys_name><sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package><sys_policy/><sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope><sys_update_name>sys_number_772f6c02f4b013107f44b2cc89952c9b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-28 00:44:32</sys_updated_on></sys_number></record_update>]]></payload>
+        <payload_hash>-846085462</payload_hash>
+        <record_name>ONB</record_name>
+        <reverted_from/>
+        <source>63e6e402f47013107f44b2cc89952c7d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 00:44:33</sys_created_on>
+        <sys_id>883f6c02f4b013107f44b2cc89952cf7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a21f9c685d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 00:44:33</sys_updated_on>
+        <type>Number</type>
+        <update_guid>8c3f6c021ab013102ba4ddb52f7b09f6</update_guid>
+        <update_guid_history>8c3f6c021ab013102ba4ddb52f7b09f6:-846085462</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 07:56:48</sys_created_on>
+        <sys_db_object display_value="" name="sys_number">sys_number</sys_db_object>
+        <sys_id>36da2d72c08d47f9968ec2850f457959</sys_id>
+        <sys_metadata>772f6c02f4b013107f44b2cc89952c9b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ONB</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_parent display_value="">96ee2402f4b013107f44b2cc89952cc2</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_scope_delete display_value="">2962e33daa294c3782c72b8c4746b991</sys_scope_delete>
+        <sys_update_name>sys_number_772f6c02f4b013107f44b2cc89952c9b</sys_update_name>
+        <sys_update_version display_value="sys_number_772f6c02f4b013107f44b2cc89952c9b">883f6c02f4b013107f44b2cc89952cf7</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 07:56:48</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

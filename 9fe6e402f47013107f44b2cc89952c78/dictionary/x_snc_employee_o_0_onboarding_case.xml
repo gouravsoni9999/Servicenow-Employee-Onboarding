@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c652964af4bc13107f44b2cc89952c82" label="Onboarding Case" max_length="40" name="x_snc_employee_o_0_onboarding_case" type="collection">
+        <element label="Joining Date" max_length="40" name="joining_date" type="glide_date"/>
+        <element choice="1" default="office" label="Work Location" max_length="40" name="work_location" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Hybrid" sequence="1" value="hybrid"/>
+                <element inactive_on_update="false" label="Office" sequence="0" value="office"/>
+                <element inactive_on_update="false" label="Remote" sequence="2" value="remote"/>
+            </choice>
+        </element>
+        <element label="Hiring Manager" max_length="32" name="hiring_manager" reference="sys_user" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Risk Explanation" max_length="1000" name="risk_explanation" type="string"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element choice="1" default="in_progress" label="Onboarding Status" max_length="40" name="onboarding_status" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="At Risk" sequence="1" value="at_risk"/>
+                <element inactive_on_update="false" label="In Progress" sequence="0" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Role Title" max_length="100" name="role_title" type="string"/>
+        <element label="Department" max_length="60" name="department" type="string"/>
+        <element default="100" label="Readiness Score" max_length="255" name="readiness_score" type="integer"/>
+        <element label="AI Summary" max_length="2000" name="ai_summary" type="string"/>
+        <element choice="1" default="low" label="Risk Level" max_length="40" name="risk_level" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+        <index name="index2">
+            <element name="hiring_manager"/>
+        </index>
+    </element>
+</database>

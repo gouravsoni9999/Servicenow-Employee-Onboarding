@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="DELETE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="Day-One Readiness Dashboard">052110360db813107f440b0f24e03fab</dashboard>
+        <name>New Tab 72</name>
+        <order>0</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 06:28:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d12190360db813107f440b0f24e03fea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 72</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>par_dashboard_tab_d12190360db813107f440b0f24e03fea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 06:28:44</sys_updated_on>
+    </par_dashboard_tab>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</application>
+        <file_path/>
+        <instance_id>63433ce9c3b81f50ec0f5385e001319a</instance_id>
+        <instance_name>sya-nov-9578-0012</instance_name>
+        <name>par_dashboard_tab_d12190360db813107f440b0f24e03fea</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab"><par_dashboard_tab action="INSERT_OR_UPDATE"><active>true</active><background_color/><dashboard display_value="Day-One Readiness Dashboard">052110360db813107f440b0f24e03fab</dashboard><name>New Tab 72</name><order>0</order><sys_class_name>par_dashboard_tab</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-11-30 06:28:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d12190360db813107f440b0f24e03fea</sys_id><sys_mod_count>0</sys_mod_count><sys_name>New Tab 72</sys_name><sys_overrides/><sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package><sys_policy/><sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope><sys_update_name>par_dashboard_tab_d12190360db813107f440b0f24e03fea</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-11-30 06:28:44</sys_updated_on></par_dashboard_tab></record_update>]]></payload>
+        <payload_hash>-927370619</payload_hash>
+        <record_name>New Tab 72</record_name>
+        <reverted_from/>
+        <source>63e6e402f47013107f44b2cc89952c7d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 06:28:44</sys_created_on>
+        <sys_id>592190360db813107f440b0f24e03fec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a22b243b250000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 06:28:44</sys_updated_on>
+        <type>PAR Dashboard Tab</type>
+        <update_guid>5921903693b813109138ad1450105beb</update_guid>
+        <update_guid_history>5921903693b813109138ad1450105beb:-927370619</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="New Tab 72">2a4be207643c53107f44f8990e2f3b3f</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 12:20:41</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_tab">par_dashboard_tab</sys_db_object>
+        <sys_id>85ceeb44bda54e08a687781cf43aa804</sys_id>
+        <sys_metadata>d12190360db813107f440b0f24e03fea</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Tab 72</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_scope_delete display_value="">2962e33daa294c3782c72b8c4746b991</sys_scope_delete>
+        <sys_update_name>par_dashboard_tab_d12190360db813107f440b0f24e03fea</sys_update_name>
+        <sys_update_version display_value="par_dashboard_tab_d12190360db813107f440b0f24e03fea">592190360db813107f440b0f24e03fec</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 12:20:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
