@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">68a46ebf292103107f44f3a98c1824cb</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 07:59:38</sys_created_on>
+        <sys_id>91c2568af4bc13107f44b2cc89952c9f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 07:59:38</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

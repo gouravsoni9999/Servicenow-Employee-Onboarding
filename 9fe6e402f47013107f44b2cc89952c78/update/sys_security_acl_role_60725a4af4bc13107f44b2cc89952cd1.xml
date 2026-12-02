@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 07:58:13</sys_created_on>
+        <sys_id>60725a4af4bc13107f44b2cc89952cd1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_employee_o_0_onboarding_case.x_snc_employee_o_0.onboarding_case_user</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_security_acl display_value="x_snc_employee_o_0_onboarding_case">a8725a4af4bc13107f44b2cc89952cc7</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_60725a4af4bc13107f44b2cc89952cd1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 07:58:13</sys_updated_on>
+        <sys_user_role display_value="x_snc_employee_o_0.onboarding_case_user" name="x_snc_employee_o_0.onboarding_case_user">9e2f2c02f4b013107f44b2cc89952c20</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

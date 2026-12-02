@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>IT, Facilities, Security, and Finance team members completing tasks</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>DYzTCGZNYD7w8KcNHJ6RLa7WrAExyPXYMoEiUbKVmn8=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_employee_o_0.dept_fulfiller</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>dept_fulfiller</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 00:08:29</sys_created_on>
+        <sys_id>a3e6e402f47013107f44b2cc89952c8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_employee_o_0.dept_fulfiller</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_user_role_a3e6e402f47013107f44b2cc89952c8e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 00:08:29</sys_updated_on>
+    </sys_user_role>
+</record_update>

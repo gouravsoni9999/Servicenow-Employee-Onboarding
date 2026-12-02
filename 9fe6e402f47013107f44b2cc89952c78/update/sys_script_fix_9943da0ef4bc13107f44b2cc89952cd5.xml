@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Seed Onboarding Schema &amp; Rules</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[(function seedOnboardingSetup() {
+    // 1. REPLACE THESE THREE WITH YOUR EXACT SCOPED TABLE NAMES (from Tables list)
+    var CASE_TABLE = 'x_snc_employee_o_0_onboarding_case';
+    var TASK_TABLE = 'x_snc_employee_o_0_onboarding_task';
+    var RULE_TABLE = 'x_snc_employee_o_0_onboarding_task_rule';
+
+    // Helper: creates a column if it does not already exist on the target table
+    function ensureColumn(tableName, columnName, label, internalType, maxLength, referenceTable, defaultValue) {
+        var dict = new GlideRecord('sys_dictionary');
+        dict.addQuery('name', tableName);
+        dict.addQuery('element', columnName);
+        dict.query();
+        if (dict.next()) {
+            gs.info('[NowMinds Setup] Column already exists: ' + tableName + '.' + columnName);
+            return;
+        }
+
+        var gr = new GlideRecord('sys_dictionary');
+        gr.initialize();
+        gr.setValue('name', tableName);
+        gr.setValue('element', columnName);
+        gr.setValue('column_label', label);
+        gr.setValue('internal_type', internalType);
+        if (maxLength) {
+            gr.setValue('max_length', maxLength);
+        }
+        if (referenceTable) {
+            gr.setValue('reference', referenceTable);
+        }
+        if (defaultValue !== undefined && defaultValue !== null) {
+            gr.setValue('default_value', String(defaultValue));
+        }
+        var sysId = gr.insert();
+        if (sysId) {
+            gs.info('[NowMinds Setup] Created column: ' + tableName + '.' + columnName);
+        } else {
+            gs.error('[NowMinds Setup] Failed column: ' + tableName + '.' + columnName);
+        }
+    }
+
+    // 2. Columns for Onboarding Case
+    ensureColumn(CASE_TABLE, 'employee', 'Employee', 'reference', 32, 'sys_user', '');
+    ensureColumn(CASE_TABLE, 'hiring_manager', 'Hiring Manager', 'reference', 32, 'sys_user', '');
+    ensureColumn(CASE_TABLE, 'role_title', 'Role Title', 'string', 100, '', '');
+    ensureColumn(CASE_TABLE, 'department', 'Department', 'string', 60, '', '');
+    ensureColumn(CASE_TABLE, 'work_location', 'Work Location', 'string', 40, '', 'Office');
+    ensureColumn(CASE_TABLE, 'joining_date', 'Joining Date', 'glide_date', 40, '', '');
+    ensureColumn(CASE_TABLE, 'readiness_score', 'Readiness Score', 'integer', 40, '', '100');
+    ensureColumn(CASE_TABLE, 'risk_level', 'Risk Level', 'string', 40, '', 'Low');
+    ensureColumn(CASE_TABLE, 'risk_explanation', 'Risk Explanation', 'string', 1000, '', '');
+    ensureColumn(CASE_TABLE, 'onboarding_status', 'Onboarding Status', 'string', 40, '', 'In Progress');
+    ensureColumn(CASE_TABLE, 'ai_summary', 'AI Summary', 'string', 2000, '', '');
+
+    // 3. Columns for Onboarding Task (extends task)
+    ensureColumn(TASK_TABLE, 'onboarding_case', 'Onboarding Case', 'reference', 32, CASE_TABLE, '');
+    ensureColumn(TASK_TABLE, 'workstream', 'Workstream', 'string', 40, '', 'HR');
+    ensureColumn(TASK_TABLE, 'criticality', 'Criticality', 'string', 40, '', 'Standard');
+    ensureColumn(TASK_TABLE, 'task_status', 'Task Status', 'string', 40, '', 'Pending');
+    ensureColumn(TASK_TABLE, 'depends_on', 'Depends On', 'reference', 32, TASK_TABLE, '');
+    ensureColumn(TASK_TABLE, 'avg_completion_days', 'Avg Completion Days', 'float', 40, '', '1');
+
+    // 4. Columns for Onboarding Task Rule
+    ensureColumn(RULE_TABLE, 'task_title', 'Task Title', 'string', 160, '', '');
+    ensureColumn(RULE_TABLE, 'workstream', 'Workstream', 'string', 40, '', 'HR');
+    ensureColumn(RULE_TABLE, 'assignment_group', 'Assignment Group', 'reference', 32, 'sys_user_group', '');
+    ensureColumn(RULE_TABLE, 'role_filter', 'Role Filter', 'string', 100, '', 'ALL');
+    ensureColumn(RULE_TABLE, 'department_filter', 'Department Filter', 'string', 100, '', 'ALL');
+    ensureColumn(RULE_TABLE, 'location_filter', 'Location Filter', 'string', 40, '', 'ALL');
+    ensureColumn(RULE_TABLE, 'criticality', 'Criticality', 'string', 40, '', 'Standard');
+    ensureColumn(RULE_TABLE, 'days_before_joining', 'Days Before Joining', 'integer', 40, '', '2');
+    ensureColumn(RULE_TABLE, 'avg_completion_days', 'Avg Completion Days', 'float', 40, '', '1.5');
+    ensureColumn(RULE_TABLE, 'active', 'Active', 'boolean', 40, '', 'true');
+
+    // 5. Seed starter task rules (idempotent: skips if task_title already exists)
+    var starterRules = [
+        {
+            task_title: 'Verify Identity, Offer Docs & Policy Sign-off',
+            workstream: 'HR',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'Critical',
+            days_before_joining: 4,
+            avg_completion_days: 1.5
+        },
+        {
+            task_title: 'Provision Laptop, SSO Account & Dev Environment',
+            workstream: 'IT',
+            role_filter: 'Software Developer',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'Critical',
+            days_before_joining: 3,
+            avg_completion_days: 2.5
+        },
+        {
+            task_title: 'Prepare Desk, ID Badge & Physical Access Pass',
+            workstream: 'Facilities',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'Office',
+            criticality: 'Standard',
+            days_before_joining: 2,
+            avg_completion_days: 1.5
+        },
+        {
+            task_title: 'Complete Security Baseline & VPN / Repo Access Check',
+            workstream: 'Security',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'Critical',
+            days_before_joining: 2,
+            avg_completion_days: 1.0
+        },
+        {
+            task_title: 'Configure Payroll Profile & Tax/Bank Setup',
+            workstream: 'Finance',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'Standard',
+            days_before_joining: 2,
+            avg_completion_days: 1.0
+        }
+    ];
+
+    for (var i = 0; i < starterRules.length; i++) {
+        var r = starterRules[i];
+        var existing = new GlideRecord(RULE_TABLE);
+        existing.addQuery('task_title', r.task_title);
+        existing.query();
+        if (existing.next()) {
+            continue;
+        }
+        var ruleGr = new GlideRecord(RULE_TABLE);
+        ruleGr.initialize();
+        ruleGr.setValue('task_title', r.task_title);
+        ruleGr.setValue('workstream', r.workstream);
+        ruleGr.setValue('role_filter', r.role_filter);
+        ruleGr.setValue('department_filter', r.department_filter);
+        ruleGr.setValue('location_filter', r.location_filter);
+        ruleGr.setValue('criticality', r.criticality);
+        ruleGr.setValue('days_before_joining', r.days_before_joining);
+        ruleGr.setValue('avg_completion_days', r.avg_completion_days);
+        ruleGr.setValue('active', true);
+        ruleGr.insert();
+        gs.info('[NowMinds Setup] Seeded rule: ' + r.task_title);
+    }
+})();]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 08:02:25</sys_created_on>
+        <sys_id>9943da0ef4bc13107f44b2cc89952cd5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Seed Onboarding Schema &amp; Rules</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_script_fix_9943da0ef4bc13107f44b2cc89952cd5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 08:04:50</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>

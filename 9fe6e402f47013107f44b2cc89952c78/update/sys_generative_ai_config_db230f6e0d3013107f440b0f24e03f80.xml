@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_configurations>{"skill_config_id":"2b230f6e0d3013107f440b0f24e03fdc"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>97230f6e0d3013107f440b0f24e03f57</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Incident Summarization</name>
+        <parent/>
+        <prompt>You are an Enterprise HR &amp; Workplace Readiness AI Copilot.
+Analyze the employee onboarding case details below and write a concise, executive-ready summary (maximum 3 short bullet points) for the Hiring Manager and HR team:
+
+- Case Number: {{onboarding_case.number}}
+- New Hire: {{onboarding_case.employee.name}}
+- Role &amp; Department: {{onboarding_case.role_title}}, {{onboarding_case.department.name}}
+- Work Location: {{onboarding_case.work_location}}
+- Joining Date: {{onboarding_case.joining_date}}
+- Readiness Score: {{onboarding_case.readiness_score}}/100
+- Risk Level: {{onboarding_case.risk_level}}
+- Detailed Risk Analysis: {{onboarding_case.risk_explanation}}
+
+Format your response strictly as:
+• Status &amp; Bottlenecks: &lt;1 sentence on current readiness and key blockers/overdue items&gt;
+• Day-1 Timeline Impact: &lt;1 sentence on schedule risk before joining&gt;
+• Recommended Next Action: &lt;1 concrete action for HR, IT, or the Hiring Manager&gt;</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>true</show_in_prompt_library>
+        <state>published</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 00:48:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>db230f6e0d3013107f440b0f24e03f80</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>97230f6e0d3013107f440b0f24e03f57</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_generative_ai_config_db230f6e0d3013107f440b0f24e03f80</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 01:18:49</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

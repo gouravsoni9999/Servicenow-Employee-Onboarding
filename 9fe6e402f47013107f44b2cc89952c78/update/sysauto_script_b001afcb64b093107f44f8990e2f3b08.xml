@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>true</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <max_drift/>
+        <name>Auto-Mark Overdue Onboarding Tasks</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek/>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period/>
+        <run_start>2026-12-01 16:15:24</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>daily</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[(function executeRule() {
+    var todayStr = new GlideDateTime().getDate().getValue(); // YYYY-MM-DD
+
+    var caseIds = [];
+    var caseGR = new GlideRecord('x_snc_employee_o_0_onboarding_case');
+    caseGR.addQuery('joining_date', '<=', todayStr);
+    caseGR.query();
+    while (caseGR.next()) {
+        caseIds.push(caseGR.getUniqueValue());
+    }
+
+    if (caseIds.length === 0) {
+        gs.info('[Employee Onboarding] No cases with joining_date <= ' + todayStr);
+        return;
+    }
+
+    var sampleTask = new GlideRecord('x_snc_employee_o_0_onboarding_task');
+    sampleTask.setLimit(1);
+    sampleTask.query();
+    var refField = 'onboarding_case';
+    if (sampleTask.next() && !sampleTask.isValidField('onboarding_case') && sampleTask.isValidField('x_snc_employee_o_0_onboarding_case')) {
+        refField = 'x_snc_employee_o_0_onboarding_case';
+    }
+
+    var taskGR = new GlideRecord('x_snc_employee_o_0_onboarding_task');
+    taskGR.addQuery(refField, 'IN', caseIds.join(','));
+    taskGR.addQuery('task_status', 'IN', 'pending,in_progress,Pending,In Progress');
+    taskGR.query();
+
+    var updatedCount = 0;
+    while (taskGR.next()) {
+        var currentStatus = taskGR.getValue('task_status');
+        var nextStatus = (currentStatus === currentStatus.toLowerCase()) ? 'overdue' : 'Overdue';
+        taskGR.setValue('task_status', nextStatus);
+        taskGR.work_notes = 'Automatically marked Overdue because Joining Date (' + todayStr + ') has arrived with this task still incomplete.';
+        taskGR.update();
+        updatedCount++;
+    }
+
+    gs.info('[Employee Onboarding] Auto-marked ' + updatedCount + ' task(s) as Overdue for Joining Date <= ' + todayStr);
+})();]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-01 16:16:43</sys_created_on>
+        <sys_id>b001afcb64b093107f44f8990e2f3b08</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Auto-Mark Overdue Onboarding Tasks</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sysauto_script_b001afcb64b093107f44f8990e2f3b08</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-01 16:28:48</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config">
+    <sn_nowassist_skill_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description><![CDATA[Generates an executive readiness summary and recommended next actions for an employee onboarding case.]]></description>
+        <edited_in_nask>false</edited_in_nask>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <internal_name>onboarding_readiness_executive_summary.2b230f6e0d3013107f440b0f24e03fdc</internal_name>
+        <is_template>false</is_template>
+        <name>Onboarding Readiness Executive Summary</name>
+        <nap_skill_applicability/>
+        <order>100</order>
+        <parent/>
+        <skill_family display_value="Other">a5efaf1c93764210aa5730f16489186d</skill_family>
+        <skill_id>07230f6e0d3013107f440b0f24e03f48</skill_id>
+        <skill_table>sys_one_extend_capability</skill_table>
+        <state>1</state>
+        <success_message/>
+        <sys_class_name>sn_nowassist_skill_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-30 00:48:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>2b230f6e0d3013107f440b0f24e03fdc</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Onboarding Readiness Executive Summary</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_2b230f6e0d3013107f440b0f24e03fdc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-30 01:18:49</sys_updated_on>
+    </sn_nowassist_skill_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=2b230f6e0d3013107f440b0f24e03fdc"/>
+</record_update>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_fix">
+    <sys_script_fix action="INSERT_OR_UPDATE">
+        <before>false</before>
+        <description/>
+        <name>Seed NowMinds Onboarding Rules</name>
+        <record_for_rollback>true</record_for_rollback>
+        <script><![CDATA[(function seedStarterRules() {
+    var RULE_TABLE = 'x_snc_employee_o_0_onboarding_task_rule';
+
+    function getGroupSysId(groupName) {
+        var gr = new GlideRecord('sys_user_group');
+        gr.addQuery('name', groupName);
+        gr.query();
+        return gr.next() ? gr.getUniqueValue() : '';
+    }
+
+    var rules = [
+        {
+            task_title: 'Verify Identity, Offer Docs & Policy Sign-off',
+            workstream: 'hr',
+            group: 'HR Onboarding',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'critical',
+            days_before_joining: 4,
+            avg_completion_days: 1.5
+        },
+        {
+            task_title: 'Provision Laptop, SSO Account & Dev Environment',
+            workstream: 'it',
+            group: 'IT Provisioning',
+            role_filter: 'Software Developer',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'critical',
+            days_before_joining: 3,
+            avg_completion_days: 2.5
+        },
+        {
+            task_title: 'Prepare Desk, ID Badge & Physical Access Pass',
+            workstream: 'facilities',
+            group: 'Facilities & Workplace',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'office',
+            criticality: 'standard',
+            days_before_joining: 2,
+            avg_completion_days: 1.5
+        },
+        {
+            task_title: 'Complete Security Baseline & VPN / Repo Access Check',
+            workstream: 'security',
+            group: 'Information Security',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'critical',
+            days_before_joining: 2,
+            avg_completion_days: 1.0
+        },
+        {
+            task_title: 'Configure Payroll Profile & Tax/Bank Setup',
+            workstream: 'finance',
+            group: 'Finance & Payroll',
+            role_filter: 'ALL',
+            department_filter: 'ALL',
+            location_filter: 'ALL',
+            criticality: 'standard',
+            days_before_joining: 2,
+            avg_completion_days: 1.0
+        }
+    ];
+
+    for (var i = 0; i < rules.length; i++) {
+        var r = rules[i];
+        var existing = new GlideRecord(RULE_TABLE);
+        existing.addQuery('task_title', r.task_title);
+        existing.query();
+        if (existing.next()) {
+            continue;
+        }
+        var rec = new GlideRecord(RULE_TABLE);
+        rec.initialize();
+        rec.setValue('task_title', r.task_title);
+        rec.setValue('workstream', r.workstream);
+        var grpId = getGroupSysId(r.group);
+        if (grpId) {
+            rec.setValue('assignment_group', grpId);
+        }
+        rec.setValue('role_filter', r.role_filter);
+        rec.setValue('department_filter', r.department_filter);
+        rec.setValue('location_filter', r.location_filter);
+        rec.setValue('criticality', r.criticality);
+        rec.setValue('days_before_joining', r.days_before_joining);
+        rec.setValue('avg_completion_days', r.avg_completion_days);
+        rec.setValue('active', true);
+        rec.insert();
+        gs.info('Seeded rule: ' + r.task_title);
+    }
+})();]]></script>
+        <sys_class_name>sys_script_fix</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-11-28 09:54:04</sys_created_on>
+        <sys_id>a37ce2cef47053107f44b2cc89952c7c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Seed NowMinds Onboarding Rules</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_script_fix_a37ce2cef47053107f44b2cc89952c7c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-11-28 09:54:04</sys_updated_on>
+        <unloadable>false</unloadable>
+    </sys_script_fix>
+</record_update>
