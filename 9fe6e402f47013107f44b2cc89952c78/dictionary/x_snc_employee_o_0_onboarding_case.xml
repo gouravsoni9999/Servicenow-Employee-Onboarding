@@ -10,6 +10,8 @@
         </element>
         <element label="Hiring Manager" max_length="32" name="hiring_manager" reference="sys_user" type="reference"/>
         <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Aadhaar Number" max_length="12" name="aadhaar_number" type="string"/>
+        <element label="PAN Number" max_length="10" name="pan_number" type="string"/>
         <element label="Risk Explanation" max_length="1000" name="risk_explanation" type="string"/>
         <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
         <element choice="1" default="in_progress" label="Onboarding Status" max_length="40" name="onboarding_status" type="string">
@@ -19,10 +21,14 @@
                 <element inactive_on_update="false" label="In Progress" sequence="0" value="in_progress"/>
             </choice>
         </element>
+        <element label="Last Name" max_length="100" name="last_name" type="string"/>
+        <element label="Contact Number" max_length="20" name="contact_number" type="string"/>
         <element label="Role Title" max_length="100" name="role_title" type="string"/>
         <element label="Department" max_length="60" name="department" type="string"/>
         <element default="100" label="Readiness Score" max_length="255" name="readiness_score" type="integer"/>
+        <element label="Personal Email" max_length="100" name="personal_email" type="string"/>
         <element label="AI Summary" max_length="2000" name="ai_summary" type="string"/>
+        <element label="First Name" max_length="100" name="first_name" type="string"/>
         <element choice="1" default="low" label="Risk Level" max_length="40" name="risk_level" type="string">
             <choice>
                 <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>

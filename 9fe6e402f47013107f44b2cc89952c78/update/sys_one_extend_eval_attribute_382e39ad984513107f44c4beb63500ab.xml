@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_one_extend_eval_attribute">
+    <sys_one_extend_eval_attribute action="INSERT_OR_UPDATE">
+        <advanced>false</advanced>
+        <capability display_value="Physical Access and KYC Clearance">dc2ef5ad984513107f44c4beb6350023</capability>
+        <capability_attribute display_value="response">7c2e39ad984513107f44c4beb6350076</capability_attribute>
+        <data_type>string</data_type>
+        <label>Golden Response</label>
+        <name>response</name>
+        <sys_class_name>sys_one_extend_eval_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:28:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>382e39ad984513107f44c4beb63500ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Golden Response</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_one_extend_eval_attribute_382e39ad984513107f44c4beb63500ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:28:14</sys_updated_on>
+        <template/>
+        <template_script><![CDATA[(function getValue(response) {
+   // response would give the response from capability 
+})(response);]]></template_script>
+    </sys_one_extend_eval_attribute>
+</record_update>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <additional_configurations>{"skill_config_id":"812e39ad984513107f44c4beb63500b2"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>602ef5ad984513107f44c4beb63500bc</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <documentation/>
+        <max_tokens>500</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic_small</model>
+        <name>Incident Summarization</name>
+        <parent/>
+        <prompt>You are a Corporate Physical Security &amp; Facilities AI Agent for NowMinds.
+Evaluate physical badge and workspace access eligibility for this new hire:
+- Employee: {{employeename}} 
+- Role: {{roletitle}} 
+- Work Location:  {{worklocation}} 
+- Joining Date:  {{joiningdate}} 
+- Identity/KYC Verified:  {{kycverified}} 
+
+Rules:
+1. If Identity/KYC Verified is "No", output "VERDICT: HOLD" and state that physical RFID access cannot be issued without verified identity documents.
+2. If Identity/KYC Verified is "Yes", output "VERDICT: PRE-CLEARED" and recommend specific badge tier and workspace allocation based on Work Location (Office = Floor-3 Dedicated Pod + Full Campus RFID Badge; Hybrid = Zone-B Flex Hot-Desk + Tier-2 RFID Access; Remote = Virtual Access Only / No Physical Badge Needed).
+Keep the response concise (4 bullet points max).</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <provider_company/>
+        <request_tokens>32018</request_tokens>
+        <show_in_prompt_library>true</show_in_prompt_library>
+        <state>published</state>
+        <structured_output_enabled>false</structured_output_enabled>
+        <structured_output_schema/>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:28:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bc2e39ad984513107f44c4beb6350030</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_name>602ef5ad984513107f44c4beb63500bc</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sys_generative_ai_config_bc2e39ad984513107f44c4beb6350030</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:42:41</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

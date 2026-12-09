@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config">
+    <sn_nowassist_skill_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description><![CDATA[Evaluates new hire KYC status, work location, and joining lead time to authorize physical badge access and seating.]]></description>
+        <edited_in_nask>false</edited_in_nask>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <internal_name>physical_access_and_kyc_clearance.812e39ad984513107f44c4beb63500b2</internal_name>
+        <is_template>false</is_template>
+        <name>Physical Access and KYC Clearance</name>
+        <nap_skill_applicability/>
+        <order>100</order>
+        <parent/>
+        <skill_family display_value="Other">a5efaf1c93764210aa5730f16489186d</skill_family>
+        <skill_id>dc2ef5ad984513107f44c4beb6350023</skill_id>
+        <skill_table>sys_one_extend_capability</skill_table>
+        <state>1</state>
+        <success_message/>
+        <sys_class_name>sn_nowassist_skill_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:28:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>812e39ad984513107f44c4beb63500b2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Physical Access and KYC Clearance</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_812e39ad984513107f44c4beb63500b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:42:41</sys_updated_on>
+    </sn_nowassist_skill_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=812e39ad984513107f44c4beb63500b2"/>
+</record_update>

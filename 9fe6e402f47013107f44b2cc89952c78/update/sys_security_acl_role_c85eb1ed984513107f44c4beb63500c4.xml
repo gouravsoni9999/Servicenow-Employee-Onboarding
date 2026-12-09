@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:28:59</sys_created_on>
+        <sys_id>c85eb1ed984513107f44c4beb63500c4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>physical_access_and_kyc_clearance.812e39ad984513107f44c4beb63500b2.snc_internal</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+        <sys_security_acl display_value="physical_access_and_kyc_clearance.812e39ad984513107f44c4beb63500b2">412e39ad984513107f44c4beb63500d9</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_c85eb1ed984513107f44c4beb63500c4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:28:59</sys_updated_on>
+        <sys_user_role display_value="snc_internal" name="snc_internal">7fcaa702933002009c8579b4f47ffbde</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

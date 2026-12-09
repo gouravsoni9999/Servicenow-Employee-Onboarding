@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="" section_id="8493de0ef4bc13107f44b2cc89952c65" sys_domain="global" table="x_snc_employee_o_0_onboarding_case" version="3" view="">
+        <sys_ui_annotation action="INSERT_OR_UPDATE">
+            <is_plain_text>true</is_plain_text>
+            <name>kyc_details</name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>45e5e56198c113107f44c4beb635002c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <text>KYC Details</text>
+            <type display_value="Info Box Blue">753f88a80f930000b12e6903cfe01206</type>
+        </sys_ui_annotation>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>20be449ef4f093107f44b2cc89952cf0</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>05e5e56198c113107f44c4beb63500af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +30,13 @@
             <element>employee</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>a0be449ef4f093107f44b2cc89952cf1</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>0de5e56198c113107f44c4beb63500af</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +44,13 @@
             <element>hiring_manager</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>2cbe449ef4f093107f44b2cc89952cf1</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>c1e5e56198c113107f44c4beb63500b0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +58,13 @@
             <element>role_title</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>a4be449ef4f093107f44b2cc89952cf2</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>89e5e56198c113107f44c4beb63500b0</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +72,13 @@
             <element>department</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>20be449ef4f093107f44b2cc89952cf3</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>41e5e56198c113107f44c4beb63500b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -74,13 +86,13 @@
             <element>work_location</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>a8be449ef4f093107f44b2cc89952cf3</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>09e5e56198c113107f44c4beb63500b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -88,13 +100,13 @@
             <element>joining_date</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>24be449ef4f093107f44b2cc89952cf4</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>cde5e56198c113107f44c4beb63500b1</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,13 +114,13 @@
             <element>onboarding_status</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>acbe449ef4f093107f44b2cc89952cf4</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>85e5e56198c113107f44c4beb63500b2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -116,13 +128,13 @@
             <element>readiness_score</element>
             <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>28be449ef4f093107f44b2cc89952cf5</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>4de5e56198c113107f44c4beb63500b2</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -130,13 +142,13 @@
             <element>risk_level</element>
             <position>9</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>a0be449ef4f093107f44b2cc89952cf6</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>05e5e56198c113107f44c4beb63500b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -144,13 +156,13 @@
             <element>risk_explanation</element>
             <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>2cbe449ef4f093107f44b2cc89952cf6</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>c9e5e56198c113107f44c4beb63500b3</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -158,13 +170,111 @@
             <element>ai_summary</element>
             <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-11-28 17:01:04</sys_created_on>
-            <sys_id>a4be449ef4f093107f44b2cc89952cf7</sys_id>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>81e5e56198c113107f44c4beb63500b4</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-11-28 17:01:04</sys_updated_on>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>45e5e56198c113107f44c4beb635002c</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>49e5e56198c113107f44c4beb63500b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type>annotation</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>first_name</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>01e5e56198c113107f44c4beb63500b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_name</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>c5e5e56198c113107f44c4beb63500b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>personal_email</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>8de5e56198c113107f44c4beb63500b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>contact_number</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>45e5e56198c113107f44c4beb63500b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>aadhaar_number</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>0de5e56198c113107f44c4beb63500b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>pan_number</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 01:42:17</sys_created_on>
+            <sys_id>c1e5e56198c113107f44c4beb63500b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_snc_employee_o_0_onboarding_case" sys_domain="global" view="Default view">8493de0ef4bc13107f44b2cc89952c65</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 01:42:17</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

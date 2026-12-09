@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="aadhaar_number" label="Aadhaar Number" language="en" table="x_snc_employee_o_0_onboarding_case">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>aadhaar_number</element>
+            <help/>
+            <hint/>
+            <label>Aadhaar Number</label>
+            <language>en</language>
+            <name>x_snc_employee_o_0_onboarding_case</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 16:25:10</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Aadhaar Number</sys_name>
+            <sys_package display_value="Employee Onboarding" source="x_snc_employee_o_0">9fe6e402f47013107f44b2cc89952c78</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Employee Onboarding">9fe6e402f47013107f44b2cc89952c78</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_employee_o_0_onboarding_case_aadhaar_number_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 16:25:14</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
